@@ -1,0 +1,11 @@
+category,name,path
+table,Client split summary,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\tables\table_client_splits.csv
+table,Detection summary,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\tables\table_detection_summary.csv
+table,Calibration ablation,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\tables\table_calibration_ablation.csv
+table,Resource cost,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\tables\table_resource_cost.csv
+figure,Calibration metric reduction,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\figures\fig_calibration_metrics.pdf
+figure,Client-wise calibration heatmap,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\figures\fig_client_policy_ece_heatmap.pdf
+model,FedAvg model states,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\models
+model,FedProx model states,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\models
+reproducibility,Environment,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\reproducibility\environment.json
+reproducibility,Feature names,F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids\reproducibility\feature_names.json

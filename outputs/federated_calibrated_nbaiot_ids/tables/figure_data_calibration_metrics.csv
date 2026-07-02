@@ -1,0 +1,9 @@
+metric,metric_label,policy,policy_label,mean,std
+ece,Mean ECE,global_temperature,Global T,0.5779702974619044,0.028469897582467544
+ece,Mean ECE,client_temperature,Client T,0.3893464083767602,0.054617894833215885
+worst_client_ece,Worst-client ECE,global_temperature,Global T,0.4900488821048181,0.014419416875699776
+worst_client_ece,Worst-client ECE,client_temperature,Client T,0.15204206829889957,0.02909267891746422
+nll,NLL,global_temperature,Global T,0.7925600642603131,0.02587419606457851
+nll,NLL,client_temperature,Client T,0.6928317662886713,0.04415717763569903
+brier,Brier,global_temperature,Global T,0.9366899091710476,0.03876176003228034
+brier,Brier,client_temperature,Client T,0.9094655253748382,0.04628485916074323

@@ -1,0 +1,2 @@
+model,input_dim,hidden_dim,parameters,clients,rounds,bytes_per_round,kb_per_round,total_communication_mb,training_seeds,elapsed_minutes
+CompactIDS,115,32,3745,9,50,269640,263.3203125,12.857437133789062,3,17.51640827258428

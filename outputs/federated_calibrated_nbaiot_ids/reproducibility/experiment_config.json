@@ -1,0 +1,30 @@
+{
+  "project_name": "federated_calibrated_nbaiot_ids",
+  "dataset_name": "N-BaIoT",
+  "task": "binary",
+  "run_id": "20260702_210939_UTC",
+  "dataset_dir": "F:\\MBZUAI UAE\\16-Conference\\4-MECOM26\\nbaiot",
+  "output_dir": "F:\\MBZUAI UAE\\16-Conference\\4-MECOM26\\outputs\\federated_calibrated_nbaiot_ids",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_clients": 9,
+  "n_features": 115,
+  "train_frac": 0.6,
+  "val_frac": 0.2,
+  "test_frac": 0.2,
+  "hidden_units": 32,
+  "rounds": 50,
+  "local_epochs": 1,
+  "learning_rate": 0.03,
+  "batch_size": 256,
+  "fedprox_mu": 0.01,
+  "ece_bins": 15,
+  "max_benign_rows_per_device": 60000,
+  "max_attack_rows_per_device": 60000,
+  "model_parameters": 3745,
+  "bytes_per_round": 269640,
+  "device": "cuda"
+}

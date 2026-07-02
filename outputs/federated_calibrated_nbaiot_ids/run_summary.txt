@@ -1,0 +1,48 @@
+FEDERATED CALIBRATED IDS ON N-BAIOT
+========================================================================
+Run ID                         : 20260702_210939_UTC
+Dataset directory              : F:\MBZUAI UAE\16-Conference\4-MECOM26\nbaiot
+Output directory               : F:\MBZUAI UAE\16-Conference\4-MECOM26\outputs\federated_calibrated_nbaiot_ids
+Clients                        : 9
+Features                       : 115
+Total samples                  : 940,024
+Train / validation / test       : 564,012 / 188,006 / 188,006
+Seeds                          : [42, 43, 44]
+
+DETECTION
+------------------------------------------------------------------------
+FedAvg F1                      : 0.99922 ± 0.00006
+FedProx F1                     : 0.99921 ± 0.00007
+FedProx recall                 : 0.99942 ± 0.00011
+FedProx ROC-AUC                : 0.99997 ± 0.00000
+
+CALIBRATION
+------------------------------------------------------------------------
+Uncalibrated mean ECE          : 0.002571 ± 0.000260
+Global-T mean ECE              : 0.001481 ± 0.000079
+Client-T mean ECE              : 0.000992 ± 0.000040
+Mean ECE reduction             : 61.42%
+Uncalibrated worst-client ECE  : 0.012115 ± 0.002294
+Client-T worst-client ECE      : 0.001798 ± 0.000032
+Worst-client ECE reduction     : 85.16%
+NLL reduction                  : 30.89%
+Brier reduction                : 9.04%
+
+RESOURCE COST
+------------------------------------------------------------------------
+Model parameters               : 3,745
+Communication per round        : 269,640 bytes
+Total communication            : 12.857 MB
+
+SELECTED OUTPUTS
+------------------------------------------------------------------------
+table           | Client split summary
+table           | Detection summary
+table           | Calibration ablation
+table           | Resource cost
+figure          | Calibration metric reduction
+figure          | Client-wise calibration heatmap
+model           | FedAvg model states
+model           | FedProx model states
+reproducibility | Environment
+reproducibility | Feature names

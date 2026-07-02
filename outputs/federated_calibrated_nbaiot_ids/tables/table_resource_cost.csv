@@ -1,0 +1,2 @@
+Model,Input dim,Hidden dim,Parameters,Clients,Rounds,Bytes/round,KB/round,Total MB
+CompactIDS,115,32,3745,9,50,269640,263.3203125,12.857437133789062
